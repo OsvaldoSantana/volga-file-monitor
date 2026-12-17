@@ -1,0 +1,27 @@
+# Dados locais e banco SQLite (contém caminhos reais da rede da empresa)
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Ambientes virtuais e caches Python
+backend/venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Dependências e builds do Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Logs e arquivos temporários
+*.log
+_vfm_benchmark_tmp*/
+.DS_Store
+Thumbs.db
+*.tmp
+.env
